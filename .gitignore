@@ -1,0 +1,30 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Arquivos de banco de dados
+*.db
+*.sqlite3
+
+# Arquivos de ambiente
+.env
+
+# Compilados Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cache do VS Code
+.vscode/
+
+# Alembic
+alembic/__pycache__/
+alembic/*.pyc
+
+# Logs
+*.log
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
